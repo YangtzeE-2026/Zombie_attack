@@ -15,10 +15,10 @@
 
 ## 快速开始
 ### 下载并直接使用
-下载 Windows 发行包，双击启动。
+下载 [Windows 发行包](https://github.com/YangtzeE-2026/Zombie_attack/releases/tag/v1.0.1)，双击启动。
 
 ### 下载源代码用 Python 运行
-1. 下载源代码：Zombie attack（下载链接）
+1. 下载源代码
 2. 安装环境
    - Python 3.12.5（Windows 64 位）
    - ```bash
@@ -27,7 +27,7 @@
 3. 运行程序
    ```bash
 python zombie-attack.py
-     ```
+   ```
 
 ## 技术栈
 - Python 3.12.5
