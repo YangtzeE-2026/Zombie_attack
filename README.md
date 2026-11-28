@@ -26,7 +26,7 @@
      ```
 3. 运行程序
    ```bash
-python zombie-attack.py
+   python zombie-attack.py
    ```
 
 ## 技术栈
